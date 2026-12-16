@@ -15,23 +15,50 @@ def _key():
 def geocode(location):
     if not location:
         return None
+
     local = find_location(location)
     if local:
-        return {"name": local["name"], "region": local["region"],
-                "latitude": local["latitude"], "longitude": local["longitude"]}
-    if not _key():
+        return {
+            "name": local["name"],
+            "region": local["region"],
+            "latitude": local["latitude"],
+            "longitude": local["longitude"],
+        }
+
+    key = _key()
+    if not key:
         return None
-    response = requests.get(
-        "https://api.openweathermap.org/geo/1.0/direct",
-        params={"q": location, "limit": 1, "appid": _key()}, timeout=10,
-    )
-    response.raise_for_status()
-    items = response.json()
-    if not items:
-        return None
-    item = items[0]
-    return {"name": item.get("name") or location, "country": item.get("country"),
-            "state": item.get("state"), "latitude": item["lat"], "longitude": item["lon"]}
+
+    queries = [location]
+
+    # OpenWeatherMap requires the country code for some US queries.
+    if "," in location:
+        parts = [part.strip() for part in location.split(",")]
+        if len(parts) == 2 and parts[-1].upper() not in ("US", "USA"):
+            queries.append(f"{location}, US")
+
+    for query in queries:
+        response = requests.get(
+            "https://api.openweathermap.org/geo/1.0/direct",
+            params={"q": query, "limit": 1, "appid": key},
+            timeout=10,
+        )
+        response.raise_for_status()
+
+        items = response.json()
+        if not items:
+            continue
+
+        item = items[0]
+        return {
+            "name": item.get("name") or location,
+            "country": item.get("country"),
+            "state": item.get("state"),
+            "latitude": item["lat"],
+            "longitude": item["lon"],
+        }
+
+    return None
 
 
 def current_by_coordinates(latitude, longitude):
