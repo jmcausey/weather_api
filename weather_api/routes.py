@@ -87,6 +87,14 @@ SENSOR_FIELDS = (
 )
 
 
+@api.get("/config")
+def public_config():
+    """Return non-secret defaults needed by the dashboard."""
+    return iso_jsonify({
+        "default_location": current_app.config.get("CURRENT_LOCATION", "")
+    })
+
+
 @api.get("/health")
 def health():
     try:
