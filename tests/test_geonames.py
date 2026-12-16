@@ -143,5 +143,16 @@ class GeoNamesTests(unittest.TestCase):
         self.assertEqual(len(count_params), 14)
 
 
+    def test_search_parses_city_and_us_state_abbreviation(self):
+        db = FakeDB()
+        rows, total = search_geonames(db, query="Athens, TX", limit=8)
+        self.assertEqual(total, 2)
+        count_sql, count_params = db.statements[0]
+        self.assertIn("p.name ILIKE %s", count_sql)
+        self.assertIn("a1.admin1_code ILIKE %s", count_sql)
+        self.assertIn("c.iso2 = %s", count_sql)
+        self.assertEqual(count_params, ["Athens", "TX", "TX", "US"])
+
+
 if __name__ == "__main__":
     unittest.main()
