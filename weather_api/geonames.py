@@ -186,20 +186,8 @@ def search_geonames(db, *, query="", continent=None, country=None, country_code=
                 clauses.append("p.name ILIKE %s")
                 params.append(city)
                 state_value = state
-                us_states = {
-                    "TX":"Texas","CA":"California","NY":"New York","FL":"Florida",
-                    "WA":"Washington","OK":"Oklahoma","LA":"Louisiana","AR":"Arkansas",
-                    "NM":"New Mexico","CO":"Colorado","GA":"Georgia","TN":"Tennessee",
-                    "NC":"North Carolina","SC":"South Carolina","VA":"Virginia",
-                    "AZ":"Arizona","NV":"Nevada","OR":"Oregon","PA":"Pennsylvania",
-                    "OH":"Ohio","MI":"Michigan","IL":"Illinois","MA":"Massachusetts"
-                }
-                if len(state_value) == 2:
-                    clauses.append("a1.name ILIKE %s")
-                    params.append(us_states.get(state_value.upper(), state_value))
-                else:
-                    clauses.append("a1.name ILIKE %s")
-                    params.append(state_value)
+                clauses.append("(a1.name ILIKE %s OR a1.admin1_code ILIKE %s)")
+                params.extend([state_value, state_value])
                 clauses.append("c.iso2 = %s")
                 params.append("US" if len(state_value) == 2 else country_code or "US")
             else:
