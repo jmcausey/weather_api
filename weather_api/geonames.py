@@ -150,8 +150,23 @@ def search_geonames(db, *, query="", continent=None, country=None, country_code=
         clauses.append("(c.iso2 ILIKE %s OR c.iso3 ILIKE %s OR c.iso_numeric = %s)")
         params.extend([country_code.strip(), country_code.strip(), country_code.strip()])
     if state:
-        clauses.append("a1.name ILIKE %s")
-        params.append(state.strip())
+        state_value = state.strip()
+        # Accept common US abbreviations as well as full state names.
+        us_states = {
+            "AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California",
+            "CO":"Colorado","CT":"Connecticut","DE":"Delaware","FL":"Florida","GA":"Georgia",
+            "HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas",
+            "KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts",
+            "MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana",
+            "NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico",
+            "NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma",
+            "OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina",
+            "SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont",
+            "VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming",
+            "DC":"District of Columbia"
+        }
+        clauses.append("(a1.name ILIKE %s OR a1.admin1_code ILIKE %s)")
+        params.extend([us_states.get(state_value.upper(), state_value), state_value])
     if county:
         clauses.append("a2.name ILIKE %s")
         params.append(county.strip())
@@ -159,11 +174,44 @@ def search_geonames(db, *, query="", continent=None, country=None, country_code=
         clauses.append("p.name ILIKE %s")
         params.append(city.strip())
     if query:
-        pattern = f"%{query.strip()}%"
-        clauses.append("""(p.name ILIKE %s OR p.ascii_name ILIKE %s OR
-            c.name ILIKE %s OR a1.name ILIKE %s OR a2.name ILIKE %s OR
-            p.geoname_id::text = %s)""")
-        params.extend([pattern] * 5 + [query.strip()])
+        term = query.strip()
+        # "City, ST" is a common UI query. Split it into canonical city and
+        # subdivision filters rather than searching for the comma literally.
+        if "," in term and not any((country, country_code, state, county, city)):
+            parts = [part.strip() for part in term.split(",")]
+            if len(parts) == 2:
+                city, state = parts
+                if len(state) == 2:
+                    country_code = "US"
+                clauses.append("p.name ILIKE %s")
+                params.append(city)
+                state_value = state
+                us_states = {
+                    "TX":"Texas","CA":"California","NY":"New York","FL":"Florida",
+                    "WA":"Washington","OK":"Oklahoma","LA":"Louisiana","AR":"Arkansas",
+                    "NM":"New Mexico","CO":"Colorado","GA":"Georgia","TN":"Tennessee",
+                    "NC":"North Carolina","SC":"South Carolina","VA":"Virginia",
+                    "AZ":"Arizona","NV":"Nevada","OR":"Oregon","PA":"Pennsylvania",
+                    "OH":"Ohio","MI":"Michigan","IL":"Illinois","MA":"Massachusetts"
+                }
+                if len(state_value) == 2:
+                    clauses.append("a1.name ILIKE %s")
+                    params.append(us_states.get(state_value.upper(), state_value))
+                else:
+                    clauses.append("a1.name ILIKE %s")
+                    params.append(state_value)
+                clauses.append("c.iso2 = %s")
+                params.append("US" if len(state_value) == 2 else country_code or "US")
+            else:
+                pattern = f"%{term}%"
+                clauses.append("(p.name ILIKE %s OR p.ascii_name ILIKE %s)")
+                params.extend([pattern, pattern])
+        else:
+            pattern = f"%{term}%"
+            clauses.append("""(p.name ILIKE %s OR p.ascii_name ILIKE %s OR
+                c.name ILIKE %s OR a1.name ILIKE %s OR a2.name ILIKE %s OR
+                p.geoname_id::text = %s)""")
+            params.extend([pattern] * 5 + [term])
     joins = """ FROM geo_places p
         JOIN geo_countries c ON c.iso2=p.country_iso2
         LEFT JOIN geo_admin1 a1 ON a1.country_iso2=p.country_iso2
