@@ -115,8 +115,14 @@ def locations():
     offset = max(request.args.get("offset", 0, type=int), 0)
     # The GeoNames import is the canonical source. Keep the old catalog as a
     # compatibility fallback for installations that have not imported it yet.
+    geo_query = query
+    geo_state = state or region
+    if query and "," in query and not geo_state and not country and not city:
+        parts = [part.strip() for part in query.split(",")]
+        if len(parts) == 2:
+            geo_query, geo_state = parts
     geo_rows, geo_total = search_geonames(
-        get_db(), query=query, country=country, state=state or region,
+        get_db(), query=geo_query, country=country, state=geo_state,
         city=city, limit=limit, offset=offset
     )
     if geo_rows:
