@@ -6,6 +6,7 @@ import requests
 
 from .db import get_db
 from .locations import find_location
+from .location_catalog import resolve_location
 from .geonames import search_geonames
 
 
@@ -17,7 +18,20 @@ def geocode(location):
     if not location:
         return None
 
-    # Resolve against the canonical GeoNames catalog first.
+    # The reusable locations_db package is the primary source of truth.
+    place = resolve_location(location)
+    if place:
+        return {
+            "name": place.get("city"),
+            "region": place.get("state_province"),
+            "country": place.get("country"),
+            "latitude": place["latitude"],
+            "longitude": place["longitude"],
+            "timezone": place.get("timezone"),
+            "geoname_id": place.get("geoname_id"),
+        }
+
+    # Keep the PostgreSQL mirror as a compatibility fallback during rollout.
     try:
         rows, _ = search_geonames(get_db(), query=location, limit=1)
     except Exception:
