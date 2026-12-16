@@ -3,3 +3,4 @@ requests
 psycopg[binary]
 gunicorn
 matplotlib
+geonames-locations-db @ https://github.com/jmcausey/locations/archive/d359cef60d7f6e61fc05af5cc06dc9cbe0bbd469.zip
