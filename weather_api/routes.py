@@ -105,10 +105,33 @@ def locations():
     city = request.args.get("city", "").strip() or None
     limit = min(max(request.args.get("limit", 50, type=int), 1), 500)
     offset = max(request.args.get("offset", 0, type=int), 0)
+    # The GeoNames import is the canonical source. Keep the old catalog as a
+    # compatibility fallback for installations that have not imported it yet.
+    geo_rows, geo_total = search_geonames(
+        get_db(), query=query, country=country, state=state or region,
+        city=city, limit=limit, offset=offset
+    )
+    if geo_rows:
+        items = []
+        for row in geo_rows:
+            item = dict(row)
+            item["name"] = item.get("city")
+            item["region"] = item.get("state_province")
+            item["display_name"] = ", ".join(
+                part for part in (item.get("city"), item.get("state_province"), item.get("country"))
+                if part
+            )
+            items.append(item)
+        return iso_jsonify({
+            "source": "GeoNames", "count": len(items), "total": geo_total,
+            "limit": limit, "offset": offset,
+            "has_more": offset + len(items) < geo_total, "items": items
+        })
     rows, total = search_locations(
         query, limit, offset=offset, region=region, country=country, state=state, city=city
     )
     return iso_jsonify({
+        "source": "legacy" if rows else "GeoNames",
         "count": len(rows), "total": total, "limit": limit,
         "offset": offset, "has_more": offset + len(rows) < total, "items": rows
     })
