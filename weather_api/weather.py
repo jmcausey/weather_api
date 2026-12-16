@@ -6,6 +6,7 @@ import requests
 
 from .db import get_db
 from .locations import find_location
+from .geonames import search_geonames
 
 
 def _key():
@@ -16,6 +17,25 @@ def geocode(location):
     if not location:
         return None
 
+    # Resolve against the canonical GeoNames catalog first.
+    try:
+        rows, _ = search_geonames(get_db(), query=location, limit=1)
+    except Exception:
+        rows = []
+    if rows:
+        place = rows[0]
+        return {
+            "name": place["city"],
+            "region": place.get("state_province"),
+            "country": place.get("country"),
+            "latitude": place["latitude"],
+            "longitude": place["longitude"],
+            "timezone": place.get("timezone"),
+            "geoname_id": place.get("geoname_id"),
+        }
+
+    # Retain compatibility with pre-GeoNames locations until the canonical
+    # catalog has been imported on an existing installation.
     local = find_location(location)
     if local:
         return {

@@ -87,6 +87,14 @@ SENSOR_FIELDS = (
 )
 
 
+@api.get("/config")
+def public_config():
+    """Return non-secret defaults needed by the dashboard."""
+    return iso_jsonify({
+        "default_location": current_app.config.get("CURRENT_LOCATION", "")
+    })
+
+
 @api.get("/health")
 def health():
     try:
@@ -105,10 +113,39 @@ def locations():
     city = request.args.get("city", "").strip() or None
     limit = min(max(request.args.get("limit", 50, type=int), 1), 500)
     offset = max(request.args.get("offset", 0, type=int), 0)
+    # The GeoNames import is the canonical source. Keep the old catalog as a
+    # compatibility fallback for installations that have not imported it yet.
+    geo_query = query
+    geo_state = state or region
+    if query and "," in query and not geo_state and not country and not city:
+        parts = [part.strip() for part in query.split(",")]
+        if len(parts) == 2:
+            geo_query, geo_state = parts
+    geo_rows, geo_total = search_geonames(
+        get_db(), query=geo_query, country=country, state=geo_state,
+        city=city, limit=limit, offset=offset
+    )
+    if geo_rows:
+        items = []
+        for row in geo_rows:
+            item = dict(row)
+            item["name"] = item.get("city")
+            item["region"] = item.get("state_province")
+            item["display_name"] = ", ".join(
+                part for part in (item.get("city"), item.get("state_province"), item.get("country"))
+                if part
+            )
+            items.append(item)
+        return iso_jsonify({
+            "source": "GeoNames", "count": len(items), "total": geo_total,
+            "limit": limit, "offset": offset,
+            "has_more": offset + len(items) < geo_total, "items": items
+        })
     rows, total = search_locations(
         query, limit, offset=offset, region=region, country=country, state=state, city=city
     )
     return iso_jsonify({
+        "source": "legacy" if rows else "GeoNames",
         "count": len(rows), "total": total, "limit": limit,
         "offset": offset, "has_more": offset + len(rows) < total, "items": rows
     })

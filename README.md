@@ -25,7 +25,9 @@ Detailed Markdown documentation is in [docs/](docs/README.md):
 ## Endpoints
 
 - GET /api/v1/health
+- GET /api/v1/config
 - GET /api/v1/locations?q=Seattle&limit=20
+- GET /api/v1/locations/geonames?q=Seattle&limit=20
 - GET /api/v1/weather?location=Seattle,WA
 - GET /api/v1/forecast?location=Seattle,WA
 - POST /api/v1/weather/collect
@@ -48,7 +50,7 @@ python3 scripts/build_database.py
 python3 scripts/import_geonames.py --sqlite ../locations/data/locations.sqlite3
 ```
 
-Search it with `GET /api/v1/locations/geonames`. Supported filters include continent, country name/code, state/province, county/district, city, and free-text query. Results include coordinates, timezone, population, GeoNames IDs, and bounded pagination. The existing `GET /api/v1/locations` endpoint and its display-name keys remain intact. See [the API reference](docs/api-reference.md#global-geonames-locations) for details and attribution requirements.
+The `locations` repository is the canonical source. `weather_api` imports its SQLite snapshot into PostgreSQL and now serves canonical GeoNames results from `GET /api/v1/locations`; `GET /api/v1/locations/geonames` remains available for explicit hierarchy searches. Search accepts city names and common `City, ST` queries, and returns coordinates, timezone, population, GeoNames ID, and hierarchy fields. The previous local JSON catalog remains a compatibility fallback for installations that have not imported GeoNames yet. `GET /api/v1/config` exposes the configured non-secret `CURRENT_LOCATION` default to the dashboard. See [the API reference](docs/api-reference.md#global-geonames-locations) for details and attribution requirements.
 
 ## Locations
 
