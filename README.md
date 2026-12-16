@@ -1,3 +1,4 @@
+<img width="1152" height="864" alt="Gemini_Generated_Image_8f9500f82945462c" src="https://github.com/user-attachments/assets/1edfa961-1e0f-4a0f-a5a8-0ab13d322ad2" />
 # weather_api
 
 API-only weather service migrated from jmcausey/weather.
