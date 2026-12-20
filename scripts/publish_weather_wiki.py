@@ -23,6 +23,15 @@ def load(region):
     path = LATEST / f"{region}.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
+def compass_direction(degrees):
+    """Convert meteorological wind degrees to a 16-point compass direction."""
+    if degrees is None:
+        return "—"
+    directions = ("N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE",
+                  "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW")
+    return directions[int((float(degrees) % 360) / 22.5 + 0.5) % 16]
+
+
 def render_region(region):
     data = load(region)
     if not data:
@@ -31,13 +40,16 @@ def render_region(region):
              f"Last successful collection: **{data.get('generated_at','unknown')}** (UTC)", "",
              f"Population-ranked locations: **{len(data.get('places', []))}**", "",
              f"![Current temperatures](https://raw.githubusercontent.com/jmcausey/weather_api/main/docs/charts/{region}-temperature.png)", "",
-             "| Rank | Place | Population | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) |",
-             "|---:|---|---:|---|---:|---:|---:|"]
+             "| Rank | Place | Conditions | Temp (°F) | Feels like (°F) | Wind (mph) | Wind Direction |",
+             "|---:|---|---|---:|---:|---:|---|"]
     for rank, item in enumerate(data.get("places", []), 1):
         p, c = item["place"], item.get("current", {})
         main, wind = c.get("main", {}), c.get("wind", {})
         weather = (c.get("weather") or [{}])[0].get("description", "—")
-        lines.append(f"| {rank} | {p['city']}, {p.get('state_province') or p.get('country','')} | {p.get('population',0):,} | {weather} | {main.get('temp','—')} | {main.get('feels_like','—')} | {wind.get('speed','—')} |")
+        direction = compass_direction(wind.get("deg"))
+        if wind.get("speed") == 0:
+            direction = "Calm"
+        lines.append(f"| {rank} | {p['city']}, {p.get('state_province') or p.get('country','')} | {weather} | {main.get('temp','—')} | {main.get('feels_like','—')} | {wind.get('speed','—')} | {direction} |")
     errors = data.get("errors", [])
     if errors:
         lines += ["", f"Collection errors: **{len(errors)}**", ""]
