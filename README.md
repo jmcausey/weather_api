@@ -7,7 +7,14 @@
 This snapshot is selected automatically from the regional cities collected by GitHub Actions and refreshed with each regional weather run.
 
 <!-- RANDOM_WEATHER_START -->
-_The random-city weather display will be populated by the next scheduled GitHub Actions collection._
+**Holguín, Holguín Province**  
+_Broken clouds_  
+
+| Temperature | Feels like | Humidity | Wind | Wind direction |
+|---:|---:|---:|---:|---|
+| 72.9 °F | 74.59 °F | 100% | 2.3 mph | N |
+
+<sub>Collected 2026-12-20 04:22 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
 <!-- RANDOM_WEATHER_END -->
 
 ## Install
