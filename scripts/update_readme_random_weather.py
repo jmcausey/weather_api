@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the README's featured current weather with a randomly selected city."""
+"""Write a randomly selected city weather report to a standalone Markdown file."""
 from __future__ import annotations
 
 import json
@@ -9,9 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LATEST = ROOT / "data" / "weather" / "latest"
-README = ROOT / "README.md"
-START = "<!-- RANDOM_WEATHER_START -->"
-END = "<!-- RANDOM_WEATHER_END -->"
+OUTPUT = ROOT / "docs" / "random_city_weather.md"
 REGIONS = ("texas", "west_coast", "east_gulf_coast", "hawaii", "caribbean")
 
 
@@ -90,15 +88,14 @@ def render_weather():
 
 
 def main():
-    content = README.read_text(encoding="utf-8")
-    start = content.find(START)
-    end = content.find(END)
-    if start < 0 or end < 0 or end < start:
-        raise RuntimeError("README random-weather markers are missing or out of order.")
-    end += len(END)
-    updated = content[:start] + START + "\n" + render_weather() + "\n" + END + content[end:]
-    README.write_text(updated, encoding="utf-8")
-    print("Updated README with a randomly selected city's current weather.")
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    content = (
+        "# Current weather — randomly selected city\n\n"
+        + render_weather()
+        + "\n"
+    )
+    OUTPUT.write_text(content, encoding="utf-8")
+    print(f"Updated {OUTPUT.relative_to(ROOT)} with a randomly selected city's current weather.")
 
 
 if __name__ == "__main__":
