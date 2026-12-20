@@ -31,7 +31,12 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg pv ruby-full
-          gem install lolcat --no-document
+          mkdir -p "$RUNNER_TEMP/gem-bin" "$RUNNER_TEMP/gems"
+          gem install lolcat --no-document \
+            --install-dir "$RUNNER_TEMP/gems" \
+            --bindir "$RUNNER_TEMP/gem-bin"
+          echo "$RUNNER_TEMP/gem-bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/gem-bin/lolcat" --version
 
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
