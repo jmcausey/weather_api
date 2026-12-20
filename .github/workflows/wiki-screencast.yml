@@ -1,0 +1,92 @@
+name: Wiki terminal screencast
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wiki-terminal-screencast
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out workflow scripts
+        uses: actions/checkout@v4
+
+      - name: Check out the GitHub Wiki
+        uses: actions/checkout@v4
+        with:
+          repository: jmcausey/weather_api.wiki
+          ref: master
+          path: weather-wiki
+          token: ${{ secrets.WIKI_TOKEN }}
+          persist-credentials: false
+
+      - name: Install terminal tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg pv ruby-full
+          gem install lolcat --no-document
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install asciinema and agg
+        run: |
+          cargo install --locked --git https://github.com/asciinema/asciinema
+          cargo install --locked --git https://github.com/asciinema/agg
+
+      - name: Install Glow
+        run: |
+          go install charm.land/glow/v3@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+        env:
+          GOTOOLCHAIN: auto
+        shell: bash
+
+      - name: Record the Wiki terminal session
+        working-directory: weather-wiki
+        env:
+          TERM: xterm-256color
+          COLORTERM: truecolor
+          PV_RATE: "80"
+          PAGE_PAUSE: "1"
+        run: |
+          mkdir -p ../output
+          asciinema rec \
+            --headless \
+            --window-size 123x36 \
+            --title "weather_api Wiki tour" \
+            --command "bash ../.github/scripts/record-wiki-screencast.sh" \
+            ../output/weather-wiki.cast
+
+      - name: Render MP4
+        run: |
+          agg \
+            --theme dracula \
+            --font-size 16 \
+            --idle-time-limit 2 \
+            --last-frame-duration 4 \
+            --no-loop \
+            output/weather-wiki.cast output/weather-wiki.gif
+
+          ffmpeg -y -i output/weather-wiki.gif \
+            -vf "fps=30,scale=1230:-2:flags=lanczos,format=yuv420p" \
+            -c:v libx264 -preset medium -crf 20 \
+            -movflags +faststart \
+            output/weather-wiki.mp4
+
+          ls -lh output/weather-wiki.mp4
+
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weather-wiki-screencast
+          path: output/weather-wiki.mp4
+          if-no-files-found: error
+          retention-days: 14
