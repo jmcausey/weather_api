@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:22:25.830494+00:00",
+  "generated_at": "2026-12-20T04:27:55.494319+00:00",
   "source": "OpenWeatherMap",
   "region": "caribbean",
   "places": [
@@ -49,7 +49,7 @@
         "clouds": {
           "all": 98
         },
-        "dt": 1797740564,
+        "dt": 1797740885,
         "sys": {
           "type": 2,
           "id": 2133648,
@@ -1665,7 +1665,7 @@
         "clouds": {
           "all": 20
         },
-        "dt": 1797740564,
+        "dt": 1797740627,
         "sys": {
           "type": 1,
           "id": 7236,
@@ -3249,7 +3249,7 @@
         "clouds": {
           "all": 91
         },
-        "dt": 1797740564,
+        "dt": 1797740885,
         "sys": {
           "country": "HT",
           "sunrise": 1797678961,
@@ -4794,9 +4794,9 @@
         ],
         "base": "stations",
         "main": {
-          "temp": 69.24,
-          "feels_like": 70.52,
-          "temp_min": 68.92,
+          "temp": 68.94,
+          "feels_like": 70.18,
+          "temp_min": 68.59,
           "temp_max": 71.02,
           "pressure": 1014,
           "humidity": 99,
@@ -4812,7 +4812,7 @@
         "clouds": {
           "all": 40
         },
-        "dt": 1797740564,
+        "dt": 1797740885,
         "sys": {
           "type": 2,
           "id": 2110708,
@@ -4833,16 +4833,16 @@
           {
             "dt": 1797746400,
             "main": {
-              "temp": 69.35,
-              "feels_like": 70.54,
-              "temp_min": 69.35,
+              "temp": 69.15,
+              "feels_like": 70.32,
+              "temp_min": 69.15,
               "temp_max": 69.58,
               "pressure": 1014,
               "sea_level": 1014,
               "grnd_level": 985,
               "humidity": 97,
-              "temp_kf": -0.13,
-              "dew_point": 68.47
+              "temp_kf": -0.24,
+              "dew_point": 68.27
             },
             "weather": [
               {
@@ -4870,16 +4870,16 @@
           {
             "dt": 1797757200,
             "main": {
-              "temp": 68.02,
-              "feels_like": 68.94,
+              "temp": 67.91,
+              "feels_like": 68.83,
               "temp_min": 67.41,
-              "temp_max": 68.02,
+              "temp_max": 67.91,
               "pressure": 1013,
               "sea_level": 1013,
               "grnd_level": 985,
               "humidity": 94,
-              "temp_kf": 0.34,
-              "dew_point": 66.22
+              "temp_kf": 0.28,
+              "dew_point": 66.13
             },
             "weather": [
               {
@@ -6372,12 +6372,12 @@
         ],
         "base": "stations",
         "main": {
-          "temp": 76.46,
-          "feels_like": 77.99,
+          "temp": 76.53,
+          "feels_like": 78.03,
           "temp_min": 74.16,
           "temp_max": 77.95,
           "pressure": 1013,
-          "humidity": 89,
+          "humidity": 88,
           "sea_level": 1013,
           "grnd_level": 998
         },
@@ -6389,7 +6389,7 @@
         "clouds": {
           "all": 98
         },
-        "dt": 1797740564,
+        "dt": 1797740664,
         "sys": {
           "type": 5,
           "id": 50014419,
@@ -6410,16 +6410,16 @@
           {
             "dt": 1797746400,
             "main": {
-              "temp": 76.77,
-              "feels_like": 78.46,
-              "temp_min": 76.77,
+              "temp": 76.82,
+              "feels_like": 78.48,
+              "temp_min": 76.82,
               "temp_max": 77.4,
               "pressure": 1013,
               "sea_level": 1013,
               "grnd_level": 998,
-              "humidity": 92,
-              "temp_kf": -0.35,
-              "dew_point": 74.26
+              "humidity": 91,
+              "temp_kf": -0.32,
+              "dew_point": 73.99
             },
             "weather": [
               {
@@ -6446,16 +6446,16 @@
           {
             "dt": 1797757200,
             "main": {
-              "temp": 76.33,
-              "feels_like": 78.08,
+              "temp": 76.35,
+              "feels_like": 78.1,
               "temp_min": 76.26,
-              "temp_max": 76.33,
+              "temp_max": 76.35,
               "pressure": 1012,
               "sea_level": 1012,
               "grnd_level": 997,
               "humidity": 94,
-              "temp_kf": 0.04,
-              "dew_point": 74.48
+              "temp_kf": 0.05,
+              "dew_point": 74.5
             },
             "weather": [
               {
@@ -7955,12 +7955,12 @@
         ],
         "base": "stations",
         "main": {
-          "temp": 74.41,
-          "feels_like": 75.63,
-          "temp_min": 71.74,
-          "temp_max": 74.41,
+          "temp": 77.85,
+          "feels_like": 79.14,
+          "temp_min": 74.41,
+          "temp_max": 77.92,
           "pressure": 1012,
-          "humidity": 87,
+          "humidity": 81,
           "sea_level": 1012,
           "grnd_level": 1003
         },
@@ -7973,10 +7973,10 @@
         "clouds": {
           "all": 99
         },
-        "dt": 1797740401,
+        "dt": 1797740886,
         "sys": {
           "type": 2,
-          "id": 2133648,
+          "id": 2111358,
           "country": "DO",
           "sunrise": 1797764825,
           "sunset": 1797804485
@@ -9600,7 +9600,7 @@
         "clouds": {
           "all": 40
         },
-        "dt": 1797740565,
+        "dt": 1797740788,
         "sys": {
           "type": 2,
           "id": 2133648,
@@ -11187,12 +11187,12 @@
         ],
         "base": "stations",
         "main": {
-          "temp": 75.92,
-          "feels_like": 77.4,
+          "temp": 76.01,
+          "feels_like": 77.45,
           "temp_min": 73.78,
           "temp_max": 77.59,
           "pressure": 1013,
-          "humidity": 89,
+          "humidity": 88,
           "sea_level": 1013,
           "grnd_level": 998
         },
@@ -11204,7 +11204,7 @@
         "clouds": {
           "all": 98
         },
-        "dt": 1797740565,
+        "dt": 1797740886,
         "sys": {
           "type": 5,
           "id": 50014419,
@@ -11225,16 +11225,16 @@
           {
             "dt": 1797746400,
             "main": {
-              "temp": 76.41,
-              "feels_like": 78.06,
-              "temp_min": 76.41,
+              "temp": 76.48,
+              "feels_like": 78.1,
+              "temp_min": 76.48,
               "temp_max": 77.4,
               "pressure": 1013,
               "sea_level": 1013,
               "grnd_level": 998,
-              "humidity": 92,
-              "temp_kf": -0.55,
-              "dew_point": 73.9
+              "humidity": 91,
+              "temp_kf": -0.51,
+              "dew_point": 73.65
             },
             "weather": [
               {
@@ -11261,16 +11261,16 @@
           {
             "dt": 1797757200,
             "main": {
-              "temp": 76.15,
-              "feels_like": 77.88,
-              "temp_min": 76.15,
+              "temp": 76.17,
+              "feels_like": 77.9,
+              "temp_min": 76.17,
               "temp_max": 76.26,
               "pressure": 1012,
               "sea_level": 1012,
               "grnd_level": 997,
               "humidity": 94,
-              "temp_kf": -0.06,
-              "dew_point": 74.3
+              "temp_kf": -0.05,
+              "dew_point": 74.32
             },
             "weather": [
               {
@@ -12787,7 +12787,7 @@
         "clouds": {
           "all": 39
         },
-        "dt": 1797740565,
+        "dt": 1797740886,
         "sys": {
           "type": 1,
           "id": 7240,
@@ -14370,7 +14370,7 @@
         "clouds": {
           "all": 91
         },
-        "dt": 1797740565,
+        "dt": 1797740886,
         "sys": {
           "country": "HT",
           "sunrise": 1797678975,
@@ -15931,7 +15931,7 @@
         "clouds": {
           "all": 67
         },
-        "dt": 1797740565,
+        "dt": 1797740617,
         "sys": {
           "type": 2,
           "id": 2110145,
@@ -17530,7 +17530,7 @@
         "clouds": {
           "all": 92
         },
-        "dt": 1797740565,
+        "dt": 1797740886,
         "sys": {
           "country": "HT",
           "sunrise": 1797678952,
@@ -19093,7 +19093,7 @@
         "clouds": {
           "all": 92
         },
-        "dt": 1797740566,
+        "dt": 1797740886,
         "sys": {
           "country": "HT",
           "sunrise": 1797678945,
@@ -20655,7 +20655,7 @@
         "clouds": {
           "all": 2
         },
-        "dt": 1797740566,
+        "dt": 1797740886,
         "sys": {
           "type": 1,
           "id": 7230,
@@ -22238,7 +22238,7 @@
         "clouds": {
           "all": 75
         },
-        "dt": 1797740566,
+        "dt": 1797740886,
         "sys": {
           "type": 1,
           "id": 7241,
@@ -23825,7 +23825,7 @@
         "clouds": {
           "all": 96
         },
-        "dt": 1797740566,
+        "dt": 1797740886,
         "sys": {
           "country": "HT",
           "sunrise": 1797679241,
@@ -25407,7 +25407,7 @@
         "clouds": {
           "all": 71
         },
-        "dt": 1797740566,
+        "dt": 1797740887,
         "sys": {
           "type": 1,
           "id": 7233,
@@ -26991,7 +26991,7 @@
         "clouds": {
           "all": 95
         },
-        "dt": 1797740566,
+        "dt": 1797740887,
         "sys": {
           "country": "HT",
           "sunrise": 1797679114,
@@ -28570,7 +28570,7 @@
         "clouds": {
           "all": 91
         },
-        "dt": 1797740567,
+        "dt": 1797740887,
         "sys": {
           "country": "HT",
           "sunrise": 1797678965,
@@ -30128,7 +30128,7 @@
         "clouds": {
           "all": 63
         },
-        "dt": 1797740567,
+        "dt": 1797740887,
         "sys": {
           "country": "CU",
           "sunrise": 1797681249,
@@ -31703,7 +31703,7 @@
         "clouds": {
           "all": 20
         },
-        "dt": 1797740567,
+        "dt": 1797740887,
         "sys": {
           "type": 1,
           "id": 7236,
@@ -33293,7 +33293,7 @@
         "clouds": {
           "all": 93
         },
-        "dt": 1797740567,
+        "dt": 1797740887,
         "sys": {
           "country": "HT",
           "sunrise": 1797678938,
@@ -34849,7 +34849,7 @@
         "clouds": {
           "all": 40
         },
-        "dt": 1797740567,
+        "dt": 1797740887,
         "sys": {
           "type": 1,
           "id": 7269,
@@ -36426,7 +36426,7 @@
         "clouds": {
           "all": 20
         },
-        "dt": 1797740567,
+        "dt": 1797740887,
         "sys": {
           "type": 1,
           "id": 7236,
@@ -38010,7 +38010,7 @@
         "clouds": {
           "all": 91
         },
-        "dt": 1797740568,
+        "dt": 1797740887,
         "sys": {
           "country": "DO",
           "sunrise": 1797764654,
@@ -39623,7 +39623,7 @@
         "clouds": {
           "all": 20
         },
-        "dt": 1797740568,
+        "dt": 1797740887,
         "sys": {
           "type": 1,
           "id": 7236,
@@ -41207,7 +41207,7 @@
         "clouds": {
           "all": 94
         },
-        "dt": 1797740568,
+        "dt": 1797740682,
         "sys": {
           "type": 2,
           "id": 2110965,
@@ -42811,7 +42811,7 @@
         "clouds": {
           "all": 20
         },
-        "dt": 1797740568,
+        "dt": 1797740888,
         "sys": {
           "type": 1,
           "id": 7236,
@@ -44392,7 +44392,7 @@
         "clouds": {
           "all": 17
         },
-        "dt": 1797740568,
+        "dt": 1797740888,
         "sys": {
           "country": "CU",
           "sunrise": 1797680352,
@@ -45943,8 +45943,8 @@
       },
       "current": {
         "coord": {
-          "lon": -66.1557,
-          "lat": 18.3986
+          "lon": -66.156,
+          "lat": 18.3991
         },
         "weather": [
           {
@@ -45968,13 +45968,13 @@
         "visibility": 10000,
         "wind": {
           "speed": 1.01,
-          "deg": 242,
+          "deg": 274,
           "gust": 1.01
         },
         "clouds": {
           "all": 70
         },
-        "dt": 1797740568,
+        "dt": 1797740623,
         "sys": {
           "type": 2,
           "id": 2080524,
@@ -45995,16 +45995,16 @@
           {
             "dt": 1797746400,
             "main": {
-              "temp": 75.52,
-              "feels_like": 76.91,
+              "temp": 75.58,
+              "feels_like": 76.96,
               "temp_min": 74.91,
-              "temp_max": 75.52,
+              "temp_max": 75.58,
               "pressure": 1015,
               "sea_level": 1015,
               "grnd_level": 1009,
               "humidity": 88,
-              "temp_kf": 0.34,
-              "dew_point": 71.73
+              "temp_kf": 0.37,
+              "dew_point": 71.78
             },
             "weather": [
               {
@@ -46032,16 +46032,16 @@
           {
             "dt": 1797757200,
             "main": {
-              "temp": 74.46,
-              "feels_like": 75.83,
+              "temp": 74.5,
+              "feels_like": 75.88,
               "temp_min": 73.78,
-              "temp_max": 74.46,
+              "temp_max": 74.5,
               "pressure": 1014,
               "sea_level": 1014,
               "grnd_level": 1009,
               "humidity": 90,
-              "temp_kf": 0.38,
-              "dew_point": 71.33
+              "temp_kf": 0.4,
+              "dew_point": 71.37
             },
             "weather": [
               {

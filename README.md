@@ -3,14 +3,14 @@
 <img width="1152" height="864" alt="Gemini_Generated_Image_8f9500f82945462c" src="https://github.com/user-attachments/assets/1edfa961-1e0f-4a0f-a5a8-0ab13d322ad2" />
 
 <!-- RANDOM_WEATHER_START -->
-**Holguín, Holguín Province**  
-_Broken clouds_  
+**Kingston, Kingston**  
+_Overcast clouds_  
 
 | Temperature | Feels like | Humidity | Wind | Wind direction |
 |---:|---:|---:|---:|---|
-| 72.9 °F | 74.59 °F | 100% | 2.3 mph | N |
+| 76.53 °F | 78.03 °F | 88% | 4.61 mph | W |
 
-<sub>Collected 2026-12-20 04:22 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
+<sub>Collected 2026-12-20 04:27 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
 <!-- RANDOM_WEATHER_END -->
 
 ## Install
