@@ -39,7 +39,7 @@ jobs:
         env:
           OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
         run: python scripts/collect_regional_weather.py weather
-      - name: Update README with a random city's current weather
+      - name: Update standalone random-city weather report
         run: python scripts/update_readme_random_weather.py
       - name: Generate charts
         run: python scripts/build_weather_charts.py
