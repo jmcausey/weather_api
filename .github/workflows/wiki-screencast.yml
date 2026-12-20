@@ -41,12 +41,15 @@ jobs:
           cargo install --locked --git https://github.com/asciinema/asciinema
           cargo install --locked --git https://github.com/asciinema/agg
 
+      - name: Set up Go
+        uses: actions/setup-go@v6
+        with:
+          go-version: "1.26.x"
+
       - name: Install Glow
         run: |
-          go install github.com/charmbracelet/glow/v2@latest
+          go install charm.land/glow/v3@latest
           echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
-        env:
-          GOTOOLCHAIN: auto
         shell: bash
 
       - name: Record the Wiki terminal session
