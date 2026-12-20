@@ -2,16 +2,11 @@
 
 <img width="1152" height="864" alt="Gemini_Generated_Image_8f9500f82945462c" src="https://github.com/user-attachments/assets/1edfa961-1e0f-4a0f-a5a8-0ab13d322ad2" />
 
-<!-- RANDOM_WEATHER_START -->
-**Newark, New Jersey**  
-_Broken clouds_  
+## Current weather — randomly selected city
 
-| Temperature | Feels like | Humidity | Wind | Wind direction |
-|---:|---:|---:|---:|---|
-| 32.9 °F | 25.25 °F | 58% | 9.22 mph | NNW |
+The featured city is selected from the latest regional weather collection and refreshed by GitHub Actions.
 
-<sub>Collected 2026-12-20 04:37 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
-<!-- RANDOM_WEATHER_END -->
+[View the latest randomly selected city's weather](docs/random_city_weather.md)
 
 ## Install
 
