@@ -39,13 +39,15 @@ jobs:
         env:
           OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
         run: python scripts/collect_regional_weather.py weather
+      - name: Update README with a random city's current weather
+        run: python scripts/update_readme_random_weather.py
       - name: Generate charts
         run: python scripts/build_weather_charts.py
       - name: Commit snapshots and charts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/weather docs/charts
+          git add data/weather docs/charts README.md
           if ! git diff --cached --quiet; then
             git commit -m "Update regional weather snapshots"
             git push

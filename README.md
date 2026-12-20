@@ -2,9 +2,13 @@
 
 <img width="1152" height="864" alt="Gemini_Generated_Image_8f9500f82945462c" src="https://github.com/user-attachments/assets/1edfa961-1e0f-4a0f-a5a8-0ab13d322ad2" />
 
-# Display Current weather data for Austin,TX  
+## Current weather — randomly selected city
 
-# See https://github.com/jmcausey/weather_api/wiki for current weather conditions"
+This snapshot is selected automatically from the regional cities collected by GitHub Actions and refreshed with each regional weather run.
+
+<!-- RANDOM_WEATHER_START -->
+_The random-city weather display will be populated by the next scheduled GitHub Actions collection._
+<!-- RANDOM_WEATHER_END -->
 
 ## Install
 
