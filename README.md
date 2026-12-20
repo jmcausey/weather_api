@@ -4,11 +4,10 @@
 
 ## Current weather — randomly selected city
 
-This snapshot is selected automatically from the regional cities collected by GitHub Actions and refreshed with each regional weather run.
+The latest randomly selected city's current conditions are updated automatically by GitHub Actions every three hours.
 
-<!-- RANDOM_WEATHER_START -->
-_The random-city weather display will be populated by the next scheduled GitHub Actions collection._
-<!-- RANDOM_WEATHER_END -->
+[View the latest randomly selected city's weather](docs/random_city_weather.md)
+
 
 ## Install
 
