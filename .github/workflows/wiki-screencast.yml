@@ -31,11 +31,18 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg pv ruby-full
-          mkdir -p "$RUNNER_TEMP/gem-bin" "$RUNNER_TEMP/gems"
+          export GEM_HOME="$RUNNER_TEMP/gems"
+          export GEM_PATH="$GEM_HOME"
+          mkdir -p "$RUNNER_TEMP/gem-bin" "$GEM_HOME"
           gem install lolcat --no-document \
-            --install-dir "$RUNNER_TEMP/gems" \
+            --install-dir "$GEM_HOME" \
             --bindir "$RUNNER_TEMP/gem-bin"
+
+          # Persist RubyGems paths for the later recording step.
+          echo "GEM_HOME=$GEM_HOME" >> "$GITHUB_ENV"
+          echo "GEM_PATH=$GEM_PATH" >> "$GITHUB_ENV"
           echo "$RUNNER_TEMP/gem-bin" >> "$GITHUB_PATH"
+
           "$RUNNER_TEMP/gem-bin/lolcat" --version
 
       - name: Install Rust toolchain
