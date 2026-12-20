@@ -2,10 +2,6 @@
 
 <img width="1152" height="864" alt="Gemini_Generated_Image_8f9500f82945462c" src="https://github.com/user-attachments/assets/1edfa961-1e0f-4a0f-a5a8-0ab13d322ad2" />
 
-## Current weather — randomly selected city
-
-This snapshot is selected automatically from the regional cities collected by GitHub Actions and refreshed with each regional weather run.
-
 <!-- RANDOM_WEATHER_START -->
 **Holguín, Holguín Province**  
 _Broken clouds_  
