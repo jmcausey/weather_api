@@ -1,10 +1,10 @@
 # Current weather — randomly selected city
 
-**La Romana, La Romana**  
-_Scattered clouds_  
+**Chula Vista, California**  
+_Few clouds_  
 
 | Temperature | Feels like | Humidity | Wind | Wind direction |
 |---:|---:|---:|---:|---|
-| 73.65 °F | 75.13 °F | 94% | 5.01 mph | S |
+| 62.96 °F | 61.3 °F | 50% | 5.75 mph | SSE |
 
-<sub>Collected 2026-12-20 09:25 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
+<sub>Collected 2026-12-20 17:21 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
