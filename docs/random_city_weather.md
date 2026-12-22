@@ -1,10 +1,10 @@
 # Current weather — randomly selected city
 
-**Havana, Havana**  
-_Few clouds_  
+**Riverside, California**  
+_Clear sky_  
 
 | Temperature | Feels like | Humidity | Wind | Wind direction |
 |---:|---:|---:|---:|---|
-| 72.03 °F | 73.35 °F | 94% | 4.61 mph | ESE |
+| 55.45 °F | 52.43 °F | 37% | 19.57 mph | N |
 
-<sub>Collected 2026-12-22 10:16 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
+<sub>Collected 2026-12-22 19:21 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
