@@ -1,10 +1,10 @@
 # Current weather — randomly selected city
 
-**Arroyo Naranjo, Havana**  
-_Scattered clouds_  
+**West Raleigh, North Carolina**  
+_Light rain_  
 
 | Temperature | Feels like | Humidity | Wind | Wind direction |
 |---:|---:|---:|---:|---|
-| 78.55 °F | 80.29 °F | 89% | 5.75 mph | SE |
+| 64.65 °F | 65.43 °F | 98% | 4 mph | WNW |
 
-<sub>Collected 2026-12-24 01:29 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
+<sub>Collected 2026-12-24 10:25 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>

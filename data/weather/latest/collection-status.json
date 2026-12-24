@@ -1,6 +1,357 @@
 {
-  "generated_at": "2026-12-24T01:29:40.443882+00:00",
+  "generated_at": "2026-12-24T10:25:26.501380+00:00",
   "locations": 140,
-  "successful": 140,
-  "errors": []
+  "successful": 70,
+  "errors": [
+    {
+      "region": "texas",
+      "place": "Houston",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.76328&lon=-95.36327&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "San Antonio",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.42412&lon=-98.49363&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Dallas",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.78306&lon=-96.80667&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Fort Worth",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.72541&lon=-97.32085&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Austin",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.26715&lon=-97.74306&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "El Paso",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=31.75872&lon=-106.48693&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Arlington",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.73569&lon=-97.10807&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Corpus Christi",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=27.80058&lon=-97.39638&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Plano",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.01984&lon=-96.69889&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Laredo",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=27.50641&lon=-99.50754&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Lubbock",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.57786&lon=-101.85517&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Garland",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.91262&lon=-96.63888&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Irving",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.81402&lon=-96.94889&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Cypress",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.96911&lon=-95.69717&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Amarillo",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.222&lon=-101.8313&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Grand Prairie",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.74596&lon=-96.99778&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Brownsville",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=25.90175&lon=-97.49748&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "McKinney",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.19762&lon=-96.61527&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Frisco",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.15067&lon=-96.82361&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "texas",
+      "place": "Pasadena",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.69106&lon=-95.2091&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Los Angeles",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.05223&lon=-118.24368&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "San Diego",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.71571&lon=-117.16472&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "San Jose",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.33939&lon=-121.89496&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "San Francisco",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.77493&lon=-122.41942&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Seattle",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.60621&lon=-122.33207&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Portland",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=45.52345&lon=-122.67621&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Fresno",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=36.74773&lon=-119.77237&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Sacramento",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=38.58157&lon=-121.4944&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Long Beach",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.76696&lon=-118.18923&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Oakland",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.80437&lon=-122.2708&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Bakersfield",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.37329&lon=-119.01871&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Anaheim",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.83529&lon=-117.9145&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Riverside",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.95335&lon=-117.39616&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Santa Ana",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.74557&lon=-117.86783&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Stockton",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.9577&lon=-121.29078&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Anchorage",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=61.21806&lon=-149.90028&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Chula Vista",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.64005&lon=-117.0842&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Irvine",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.66946&lon=-117.82311&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Tri-Cities",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=46.2454&lon=-119.19617&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Fremont",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.54827&lon=-121.98857&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Spokane",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.65966&lon=-117.42908&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Tacoma",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=47.25288&lon=-122.44429&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "San Bernardino",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.10834&lon=-117.28977&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Fontana",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.09223&lon=-117.43505&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Modesto",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=37.6391&lon=-120.99688&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Oxnard",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.1975&lon=-119.17705&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Moreno Valley",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.93752&lon=-117.23059&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Huntington Beach",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.6603&lon=-117.99923&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Glendale",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=34.14251&lon=-118.25508&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "west_coast",
+      "place": "Vancouver",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=45.63873&lon=-122.66149&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "New York City",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.71427&lon=-74.00597&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Brooklyn",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.6501&lon=-73.94958&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Queens",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.68149&lon=-73.83652&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Houston",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.76328&lon=-95.36327&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "San Antonio",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=29.42412&lon=-98.49363&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "The Bronx",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=40.84985&lon=-73.86641&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Dallas",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.78306&lon=-96.80667&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Jacksonville",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.33218&lon=-81.65565&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Fort Worth",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=32.72541&lon=-97.32085&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Austin",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=30.26715&lon=-97.74306&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Charlotte",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=35.22709&lon=-80.84313&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "El Paso",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=31.75872&lon=-106.48693&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Boston",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=42.35843&lon=-71.05977&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Baltimore",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/forecast?lat=39.29038&lon=-76.61219&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "South Boston",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=42.33343&lon=-71.04949&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "east_gulf_coast",
+      "place": "Atlanta",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=33.749&lon=-84.38798&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "hawaii",
+      "place": "Makakilo / Kapolei / Honokai Hale",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=21.3374&lon=-158.09676&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "hawaii",
+      "place": "Kalihi-Palama",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=21.32608&lon=-157.87594&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "hawaii",
+      "place": "Joint Base Pearl Harbor Hickam",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=21.34906&lon=-157.94713&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    },
+    {
+      "region": "hawaii",
+      "place": "Aliamanu / Salt Lakes / Foster Village",
+      "error": "502 Server Error: Bad Gateway for url: https://api.openweathermap.org/data/2.5/weather?lat=21.36022&lon=-157.91838&appid=5c4b09fdb3cbf0962a16af90febbf116&units=imperial"
+    }
+  ]
 }
