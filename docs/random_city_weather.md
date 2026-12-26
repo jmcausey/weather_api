@@ -1,10 +1,10 @@
 # Current weather — randomly selected city
 
-**Fresno, California**  
+**San Bernardino, California**  
 _Clear sky_  
 
 | Temperature | Feels like | Humidity | Wind | Wind direction |
 |---:|---:|---:|---:|---|
-| 53.29 °F | 52.03 °F | 79% | 6.91 mph | SW |
+| 49.69 °F | 47.03 °F | 54% | 6.55 mph | NNE |
 
-<sub>Collected 2026-12-26 01:12 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
+<sub>Collected 2026-12-26 10:00 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
