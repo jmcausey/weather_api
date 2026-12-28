@@ -1,10 +1,10 @@
 # Current weather — randomly selected city
 
-**Kaneohe, Hawaii**  
-_Broken clouds_  
+**Norfolk, Virginia**  
+_Moderate rain_  
 
 | Temperature | Feels like | Humidity | Wind | Wind direction |
 |---:|---:|---:|---:|---|
-| 74.79 °F | 75.07 °F | 66% | 8.05 mph | NNE |
+| 54.59 °F | 53.56 °F | 81% | 11.5 mph | E |
 
-<sub>Collected 2026-12-27 19:48 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
+<sub>Collected 2026-12-28 01:07 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
