@@ -1,10 +1,10 @@
 # Current weather — randomly selected city
 
-**Kahului, Hawaii**  
-_Scattered clouds_  
+**Grand Prairie, Texas**  
+_Clear sky_  
 
 | Temperature | Feels like | Humidity | Wind | Wind direction |
 |---:|---:|---:|---:|---|
-| 72.55 °F | 73.31 °F | 81% | 14.97 mph | NE |
+| 52.59 °F | 49.8 °F | 48% | 5.75 mph | S |
 
-<sub>Collected 2026-12-29 07:09 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
+<sub>Collected 2026-12-29 17:17 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
