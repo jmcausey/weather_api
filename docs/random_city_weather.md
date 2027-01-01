@@ -1,10 +1,10 @@
 # Current weather — randomly selected city
 
-**Fresno, California**  
-_Light rain_  
+**Anchorage, Alaska**  
+_Few clouds_  
 
 | Temperature | Feels like | Humidity | Wind | Wind direction |
 |---:|---:|---:|---:|---|
-| 57.02 °F | 56.61 °F | 89% | 8.05 mph | E |
+| 12.99 °F | 2.68 °F | 85% | 6.91 mph | NNE |
 
-<sub>Collected 2026-12-31 23:37 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
+<sub>Collected 2027-01-01 06:56 UTC · OpenWeatherMap · Randomly selected from the regional collection</sub>
